@@ -1,0 +1,199 @@
+/* ===== STYLE.CSS - Minimal & Glassy Theme ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #eef7ff;
+    color: #222;
+}
+
+/* Navigation */
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+.logo span {
+    color: #0077ff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #0077ff;
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(135deg, #cce9ff, #ffffff);
+}
+.hero h1 span {
+    color: #0077ff;
+}
+
+.btn {
+    padding: 10px 25px;
+    border: none;
+    background: #0077ff;
+    color: #fff;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Sections */
+section {
+    padding: 90px 10%;
+    text-align: center;
+}
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #0077ff;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.skill-box {
+    background: rgba(255,255,255,0.6);
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.4);
+    backdrop-filter: blur(8px);
+    font-weight: 600;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+/* Projects */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.project-card {
+    width: 250px;
+    padding: 20px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.4);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Contact */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 350px;
+    margin: auto;
+}
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #d7ecff;
+    margin-top: 50px;
+}
+/* Profile image - Minimal & Glassy theme */
+.profile-wrap{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+/* circular image with soft border + glassy ring */
+.profile-img{
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid rgba(255,255,255,0.8); /* subtle ring */
+  box-shadow: 0 12px 30px rgba(3,40,85,0.12);
+  background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+/* small badge under the image */
+.profile-badge{
+  font-size: 13px;
+  font-weight: 600;
+  color: #0057d9;
+  background: rgba(255,255,255,0.65);
+  padding: 6px 10px;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(0,87,217,0.12);
+}
+
+/* hover effect */
+.profile-img:hover{
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 22px 40px rgba(3,40,85,0.16);
+}
+
+/* responsive */
+@media (max-width:700px){
+  .profile-img{ width:110px; height:110px; border-width:5px; }
+  .profile-badge{ font-size:12px; padding:5px 8px; }
+}
+
